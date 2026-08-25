@@ -26,7 +26,7 @@ An ongoing SaaS project developed end-to-end, including CRM workflows, customer 
 
 Websites and e-commerce experiences developed and managed with WordPress and Shopify, focusing on usability, product presentation, SEO and conversion.
 
-- [Mini Paddock F1](https://minipaddockf1.com/)
+- [Mini Paddock F1](https://minipaddock.com/)
 - [Del Rey Lubrificantes](https://delreylubrificantes.com.br/)
 
 ## Tech stack
@@ -51,7 +51,7 @@ I use AI-assisted development with **Claude Code and Codex** to explore solution
 - [LinkedIn](https://www.linkedin.com/in/samuelmendes-front-end/)
 - [Hidro Fiber Banheiras](https://hidrofiberbanheiras.com.br/)
 - [Hidro Fiber do Brasil](https://hidrofiberdobrasil.com.br/)
-- [Mini Paddock F1](https://minipaddockf1.com/)
+- [Mini Paddock F1](https://minipaddock.com/)
 - [Del Rey Lubrificantes](https://delreylubrificantes.com.br/)
 - [Fórum Covilhã](https://www.forumcovilha.pt/)
 - [Portfolio / curriculum](https://samuelmendess.github.io/)
